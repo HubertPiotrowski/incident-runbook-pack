@@ -1,0 +1,5 @@
+fields @timestamp, @message
+| filter @message like / 5\d\d / or @message like /ELB-5xx/
+| sort @timestamp desc
+| limit 100
+

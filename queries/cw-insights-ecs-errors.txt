@@ -1,0 +1,5 @@
+fields @timestamp, @message, @logStream
+| filter @message like /ERROR|Exception|Stack trace|OOM|Killed/
+| sort @timestamp desc
+| limit 100
+
